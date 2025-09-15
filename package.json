@@ -1,0 +1,39 @@
+{
+  "name": "mcp-server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc -p .",
+    "start": "node dist/server.js",
+    "dev": "node --env-file=.env --watch dist/server.js",
+    "typecheck": "tsc -p . --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "dependencies": {
+    "@google-cloud/local-auth": "^2.1.1",
+    "@modelcontextprotocol/sdk": "^1.18.0",
+    "chrono-node": "^2.8.4",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "express-ws": "^5.0.2",
+    "googleapis": "^131.0.0",
+    "luxon": "^3.7.2",
+    "node-fetch": "^2.7.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/express-ws": "^3.0.5",
+    "@types/luxon": "^3.7.1",
+    "@types/node": "^24.4.0",
+    "@types/node-fetch": "^2.6.13",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
